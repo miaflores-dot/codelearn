@@ -9,7 +9,8 @@ const links = [
   { href: '/playground', label: 'Playground',  icon: '⚡' },
   { href: '/videos',     label: 'Videos',      icon: '🎬' },
   { href: '/examples',   label: 'Ejemplos',    icon: '💡' },
-  { href: '/blockchain', label: 'Blockchain',  icon: '🔗' },
+  { href: '/blockchain',   label: 'Blockchain',   icon: '🔗' },
+  { href: '/certificates', label: 'Certificados', icon: '🏆' },
 ]
 
 export default function Navbar() {
